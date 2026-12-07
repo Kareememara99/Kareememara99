@@ -1,9 +1,10 @@
+
 <h1 align="center">
-  Hi There👋, I'm Kareem Emara
+  Hi There 👋, I'm Kareem Emara
 </h1>
 
 <h3 align="center">
-  Aspiring Data Engineer | Computer & Communications Engineering Student
+  Data Engineer | Computer & Communications Engineering Student
 </h3>
 
 <p align="center">
@@ -14,24 +15,30 @@
 
 ## 👨‍💻 About Me
 
-I'm **Kareem Emara**, a Computer and Communications Engineering student at **Alexandria National University**, currently pursuing my path toward becoming a **Data Engineer**.
+I'm **Kareem Emara**, a Computer and Communications Engineering student at **Alexandria National University**, passionate about **Data Engineering, Big Data, and Cloud Technologies**.
 
-I'm particularly interested in how raw data can be transformed into meaningful information through **data cleaning, databases, ETL/ELT, data pipelines, and cloud technologies**.
+I have successfully completed the **Microsoft Data Engineering Track – Digital Egypt Pioneers Initiative (DEPI), Round 5**, where I gained practical experience in data engineering concepts, database management, data processing, ETL/ELT workflows, data warehousing, big data technologies, and cloud-based data solutions.
 
-Currently, I'm developing my Data Engineering skills through the **Microsoft Data Engineering Track at DEPI**, where I'm working with Python, SQL, databases, data processing, ETL/ELT, Microsoft Azure, Big Data concepts, and emerging technologies such as Vector Databases and RAG systems.
+Throughout the program, I worked with various technologies and tools, including **Python, SQL Server, SSIS, MongoDB, Apache Spark, PySpark, Hadoop, Apache Kafka, Docker, and Microsoft Azure**.
 
-I enjoy learning by building projects and applying what I study to real-world problems.
+I also explored modern cloud data platforms and AI technologies, including **Azure Data Factory, Azure Data Lake Storage (ADLS), Azure Synapse Analytics, Azure Databricks, Microsoft Fabric, Vector Databases (ChromaDB), LLM APIs, and Retrieval-Augmented Generation (RAG)**.
 
-### 🚀 Currently Learning
+I'm particularly interested in building scalable data pipelines, designing efficient data workflows, transforming raw data into meaningful insights, and exploring how cloud and AI technologies can solve real-world problems.
 
-* 🐍 Python for Data Engineering
-* 🗄️ SQL & Databases
-* 🔄 ETL / ELT Pipelines
-* ☁️ Microsoft Azure
-* 📊 Data Processing & Analysis
-* 🧱 Big Data Technologies
-* 🤖 AI Fundamentals
-* 🔎 Vector Databases & RAG
+I enjoy learning through hands-on projects, continuously improving my technical skills, and turning theoretical knowledge into practical solutions.
+
+### 🚀 Technical Skills & Areas of Interest
+
+- 🐍 **Programming:** Python, Advanced Python, Java, C
+- 🗄️ **Databases:** SQL Server, MySQL, MongoDB, ChromaDB
+- 🔄 **Data Engineering:** ETL/ELT, Data Warehousing, Data Pipelines, SSIS, Data Integration
+- ⚙️ **Big Data:** Hadoop, Apache Spark, PySpark, Apache Kafka
+- ☁️ **Cloud Technologies:** Microsoft Azure, ADLS, Azure Data Factory, Azure Synapse Analytics, Azure Databricks, Microsoft Fabric
+- 🐳 **DevOps & Linux:** Docker, Linux Fundamentals
+- 🌐 **Backend & Automation:** Flask, REST APIs, Selenium
+- 🤖 **AI & Modern Technologies:** AI Fundamentals, Embeddings, Vector Databases, LLM APIs, RAG Systems
+- 📊 **Data Processing:** Pandas, NumPy
+- 🔧 **Development Tools:** Git, GitHub, Visual Studio Code, Jupyter Notebook
 
 ---
 
@@ -43,25 +50,53 @@ I enjoy learning by building projects and applying what I study to real-world pr
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" alt="SQL"/>
 </p>
 
-### 📊 Data Engineering & Analysis
+### 📊 Data Engineering & Databases
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="45" height="45" alt="SQL Server"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg" width="45" height="45" alt="Apache"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hadoop/hadoop-original.svg" width="45" height="45" alt="Hadoop"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg" width="45" height="45" alt="Apache Airflow"/>
+</p>
+
+### ☁️ Cloud & Big Data Technologies
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="45" height="45" alt="Microsoft Azure"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg" width="45" height="45" alt="Apache Spark"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" height="45" alt="Docker"/>
+</p>
+
+### 📈 Data Analysis & Processing
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="45" height="45" alt="Azure"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="45" height="45" alt="Jupyter"/>
 </p>
 
-### 🔧 Tools
+### 🔧 Development Tools
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="45" height="45" alt="Jupyter"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
 </p>
+
+---
+
+## 🎓 Training & Certifications
+
+- **Microsoft Data Engineering Track – DEPI (Round 5)**
+  - Successfully Completed
+  - Data Engineering, Big Data, Cloud Technologies, ETL/ELT, and AI Fundamentals.
+
+---
 
 ## 🤝 Let's Connect
 
