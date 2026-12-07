@@ -47,34 +47,48 @@ I enjoy learning through hands-on projects, continuously improving my technical 
 
 ## 🛠️ Technologies & Tools
 
-<p align="center">
-  <strong>💻 Programming Languages</strong>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=python,java,c" height="50" alt="Programming Languages"/>
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/>
 </p>
 
-<p align="center">
-  <strong>🗄️ Databases & Big Data</strong>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,azure,hadoop,spark,kafka" height="50" alt="Databases and Big Data"/>
+### 📊 Data Engineering & Databases
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="45" height="45" alt="SQL Server"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg" width="45" height="45" alt="Apache"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hadoop/hadoop-original.svg" width="45" height="45" alt="Hadoop"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg" width="45" height="45" alt="Apache Airflow"/>
 </p>
 
-<p align="center">
-  <strong>📊 Data Analysis & Processing</strong>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=pandas,numpy,jupyter" height="50" alt="Data Analysis"/>
+### ☁️ Cloud & Big Data Technologies
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="45" height="45" alt="Microsoft Azure"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg" width="45" height="45" alt="Apache Spark"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" height="45" alt="Docker"/>
 </p>
 
-<p align="center">
-  <strong>☁️ Cloud & DevOps</strong>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=azure,docker,linux" height="50" alt="Cloud and DevOps"/>
+### 📈 Data Analysis & Processing
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="45" height="45" alt="Jupyter"/>
 </p>
 
-<p align="center">
-  <strong>🔧 Development Tools</strong>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" height="50" alt="Development Tools"/>
+### 🔧 Development Tools
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
 </p>
 
 ---
