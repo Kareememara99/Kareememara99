@@ -93,14 +93,6 @@ I enjoy learning through hands-on projects, continuously improving my technical 
 
 ---
 
-## 🎓 Training & Certifications
-
-- **Microsoft Data Engineering Track – DEPI (Round 5)**
-  - Successfully Completed
-  - Data Engineering, Big Data, Cloud Technologies, ETL/ELT, and AI Fundamentals.
-
----
-
 ## 🤝 Let's Connect
 
 <p align="left">
